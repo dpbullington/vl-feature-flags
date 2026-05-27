@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dotnet --list-sdks)",
+      "Bash(dotnet --version)",
+      "Bash(dotnet build *)",
+      "Bash(dotnet add *)",
+      "Bash(dotnet test *)",
+      "Bash(npm --version)",
+      "Bash(brew list *)",
+      "Bash(nvm ls *)",
+      "Read(//usr/local/bin/**)",
+      "Read(//opt/homebrew/bin/**)",
+      "Bash(brew --version)",
+      "Bash(brew install *)",
+      "Bash(export PATH=\"/opt/homebrew/bin:$PATH\")",
+      "Bash(dotnet new *)",
+      "Bash(dotnet sln *)",
+      "Bash(npm install *)",
+      "Bash(npm run *)"
+    ]
+  }
+}

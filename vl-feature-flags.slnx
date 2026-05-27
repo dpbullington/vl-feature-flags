@@ -1,0 +1,16 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/VL.FeatureFlags.Api/VL.FeatureFlags.Api.csproj" />
+    <Project Path="src/VL.FeatureFlags.Application/VL.FeatureFlags.Application.csproj" />
+    <Project Path="src/VL.FeatureFlags.Domain/VL.FeatureFlags.Domain.csproj" />
+    <Project Path="src/VL.FeatureFlags.Infrastructure/VL.FeatureFlags.Infrastructure.csproj" />
+    <Project Path="src/VL.FeatureFlags.ManagementUI/VL.FeatureFlags.ManagementUI.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/VL.FeatureFlags.Api.SystemTests/VL.FeatureFlags.Api.SystemTests.csproj" />
+    <Project Path="tests/VL.FeatureFlags.Application.UnitTests/VL.FeatureFlags.Application.UnitTests.csproj" />
+    <Project Path="tests/VL.FeatureFlags.Domain.UnitTests/VL.FeatureFlags.Domain.UnitTests.csproj" />
+    <Project Path="tests/VL.FeatureFlags.Infrastructure.IntegrationTests/VL.FeatureFlags.Infrastructure.IntegrationTests.csproj" />
+    <Project Path="tests/VL.FeatureFlags.ManagementUI.AcceptanceTests/VL.FeatureFlags.ManagementUI.AcceptanceTests.csproj" />
+  </Folder>
+</Solution>

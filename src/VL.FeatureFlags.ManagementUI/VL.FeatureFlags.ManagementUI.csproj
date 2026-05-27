@@ -1,0 +1,34 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <NoWarn>CS1591</NoWarn>
+    <!-- Relative path to the Vue.js SPA source -->
+    <SpaRoot>ClientApp</SpaRoot>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.6" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\VL.FeatureFlags.Api\VL.FeatureFlags.Api.csproj" />
+    <ProjectReference Include="..\VL.FeatureFlags.Application\VL.FeatureFlags.Application.csproj" />
+    <ProjectReference Include="..\VL.FeatureFlags.Infrastructure\VL.FeatureFlags.Infrastructure.csproj" />
+  </ItemGroup>
+
+  <!--
+    Automatically run `npm ci && npm run build` during `dotnet publish` (Release builds).
+    For development, run `npm run dev` in ClientApp/ separately (Vite proxies /api to ASP.NET Core).
+  -->
+  <Target Name="NpmBuildSpa" BeforeTargets="PrepareForPublish" Condition="$(Configuration) == 'Release'">
+    <Message Text="Building Vue.js SPA in $(SpaRoot)..." Importance="high" />
+    <Exec Command="npm ci" WorkingDirectory="$(SpaRoot)" />
+    <Exec Command="npm run build" WorkingDirectory="$(SpaRoot)" />
+  </Target>
+
+</Project>
